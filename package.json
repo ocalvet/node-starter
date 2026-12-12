@@ -46,6 +46,8 @@
     "rimraf": "^2.6.3"
   },
   "overrides": {
-    "tar": "^8.1.8"
+    "tar": "^8.1.8",
+    "cross-spawn": "^8.0.0",
+    "decode-uri-component": "^0.5.1"
   }
 }
